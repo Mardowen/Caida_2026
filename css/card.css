@@ -1,0 +1,85 @@
+/* Estructura principal para cada canto */
+.cantos {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+/* Contenedor de cada "canto" */
+.menu_card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Contenedor solo para las 3 cartas */
+.card-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: nowrap;
+    width: 100%;
+    margin-bottom: 15px;
+    gap: 15px;
+
+}
+
+
+.card {
+    width: 120px;
+    height: 160px;
+    border-radius: 15px;
+    background: #212121;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    flex-shrink: 0;
+    overflow: hidden;
+
+    position: relative;
+
+
+}
+
+.menu_card h2 {
+    color: var(--gengar-accent);
+
+    margin: 0;
+    font-size: 1.4rem;
+    text-align: center;
+    padding: 8px 20px;
+    background: rgba(73, 42, 92, 0.2);
+
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    object-position: center;
+
+    display: block;
+
+}
+
+.card img.cover {
+    object-fit: cover;
+    /* Recorta lados si es necesario, pero llena el espacio */
+}
+
+.post-data {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 75%;
+    text-align: center;
+
+}
